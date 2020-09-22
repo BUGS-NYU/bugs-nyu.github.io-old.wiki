@@ -19,4 +19,4 @@ The following people are members of BUGS:
 - Samuel Lin
 - Evan Silverman
 - Adam Moritz
-
+- Andy Huang
